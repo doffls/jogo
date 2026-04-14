@@ -1,0 +1,25 @@
+ body {
+    font-family: 'Courier New', Courier, monospace;
+    background: #4e0000;
+    color: black;
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+ }
+
+ .game {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+ }
+
+ input {
+    padding: 10px;
+    margin: 10px;
+ }
+
+button {
+    color: #000000;
+    background: #484848
+}
